@@ -978,6 +978,16 @@
         ]
     },
     {
+        "saga": "Carnage",
+        "films": [
+            {
+                "it": "Carnage",
+                "original": "Carnage",
+                "year": 2011
+            }
+        ]
+    },
+    {
         "saga": "Cars",
         "films": [
             {
@@ -6425,6 +6435,16 @@
                 "it": "The Irishman",
                 "original": "The Irishman",
                 "year": 2019
+            }
+        ]
+    },
+    {
+        "saga": "The Invite",
+        "films": [
+            {
+                "it": "The Invite - Il Piacere è tutto nostro",
+                "original": "The Invite",
+                "year": 2026
             }
         ]
     },
